@@ -37,4 +37,4 @@ Kaggle [H&M Personalized Fashion Recommendations](https://www.kaggle.com/competi
 - Test error is higher than CV error because August 2020 spend was more volatile (COVID-era shift online).
 
 ## Files
-- `B1-05-HM-Spend-Prediction.ipynb`: the full notebook (EDA, feature engineering, selection, model comparison, tuning, test evaluation, interpretation and limitations). It downloads the data from Google Drive with `gdown`, so it runs in Colab without manual uploads.
+- `HM-Spend-Prediction.ipynb`: the full notebook (EDA, feature engineering, selection, model comparison, tuning, test evaluation, interpretation and limitations). It downloads the data from Google Drive with `gdown`, so it runs in Colab without manual uploads.
